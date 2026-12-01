@@ -1,290 +1,66 @@
 <!DOCTYPE html>
-<html lang="en" data-theme="light">
+<html lang="en">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="The Urban Plate – Contemporary dining in the heart of the city.">
-  <title>The Urban Plate – Contemporary Restaurant</title>
-  <!-- Google Fonts -->
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>The Urban Plate | Home</title>
   <link rel="stylesheet" href="css/style.css">
   <link rel="stylesheet" href="css/responsive.css">
 </head>
 <body>
-
-  <!-- ===== HEADER ===== -->
-  <header class="site-header" id="site-header">
-    <div class="container header-inner">
-      <a href="index.html" class="logo" aria-label="The Urban Plate – Home">
-        <span class="logo-name">The Urban Plate</span>
-        <span class="logo-tagline">Contemporary Dining</span>
-      </a>
-      <nav class="main-nav" aria-label="Main navigation">
-        <button class="nav-toggle" aria-expanded="false" aria-controls="nav-links" aria-label="Toggle navigation">
-          <span class="hamburger">☰</span>
-        </button>
-        <ul class="nav-links" id="nav-links" role="list">
-          <li><a href="index.html" class="nav-link active">Home</a></li>
-          <li><a href="menu.html" class="nav-link">Menu</a></li>
-          <li><a href="about.html" class="nav-link">About Us</a></li>
-          <li><a href="gallery.html" class="nav-link">Gallery</a></li>
-          <li><a href="contact.html" class="nav-link">Contact</a></li>
-        </ul>
-      </nav>
-    </div>
+  <header>
+    <a class="logo" href="index.html">The Urban Plate</a>
+    <nav>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="menu.html">Menu</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
   </header>
 
   <main>
-
-    <!-- ===== HERO SECTION ===== -->
-    <section class="hero" style="background-image: url('https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=1920&q=80')">
-      <div class="hero-overlay"></div>
-      <div class="hero-content container">
-        <span class="hero-eyebrow fade-in">Welcome to The Urban Plate • By Mehak</span>
-        <h1 class="hero-title fade-in">Where Indian Soul<br>Meets Contemporary Art</h1>
-        <p class="hero-subtitle fade-in">Authentic flavours, artisanal Indian spices, and progressive culinary finesse — inspired by the warmth of Atithi Devo Bhava.</p>
-        <div class="hero-cta fade-in">
-          <a href="menu.html" class="btn-primary">Explore Menu</a>
-          <a href="contact.html" class="btn-secondary">Book a Table</a>
-        </div>
-      </div>
+    <section class="hero">
+      <h1>Indian flavours, made with care</h1>
+      <p>Welcome to The Urban Plate, a friendly restaurant near India Gate in New Delhi.</p>
+      <a class="button" href="menu.html">See our menu</a>
+      <a class="button" href="contact.html">Book a table</a>
     </section>
 
-    <!-- ===== INTRODUCTION SECTION ===== -->
-    <section class="intro-section">
-      <div class="container intro-inner">
-        <div class="intro-text">
-          <span class="section-eyebrow">Our Story • Founded by Mehak</span>
-          <h2 class="section-title">A Symphony of Spices, <br>Rooted in Royal Tradition</h2>
-          <p>Nestled near the historic India Gate in New Delhi, The Urban Plate was founded by Mehak with a singular passion: to elevate authentic Indian culinary heritage into an unforgettable fine dining encounter. Each recipe honors generational cooking traditions — from hand-ground masalas and coastal infusions to slow-cooked tandoori delicacies.</p>
-          <p>Under Mehak's culinary vision, our kitchen celebrates the bounty of Indian agriculture, sourcing directly from organic spice estates in Kerala, saffron orchards of Kashmir, and local farmsteads. Guided by the revered Indian philosophy of <em>Atithi Devo Bhava</em> ("the guest is divine"), we invite you to experience hospitality that touches the soul.</p>
-          <a href="about.html" class="btn-outline">Discover Mehak's Story</a>
-        </div>
-        <div class="intro-image">
-          <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=600&h=700&fit=crop&auto=format" alt="Chefs preparing food in the Urban Plate kitchen" loading="lazy">
-          <div class="intro-image-badge">
-            <span class="badge-number">10+</span>
-            <span class="badge-label">Years of Excellence</span>
-          </div>
-        </div>
-      </div>
+    <section class="content">
+      <h2>Good food, shared together</h2>
+      <p>We bring traditional Indian spices and fresh ingredients together in a relaxed dining room. Our dishes are inspired by family recipes and the flavours of India.</p>
+      <a href="about.html">Read our story</a>
     </section>
 
-    <!-- ===== FEATURED DISHES SECTION ===== -->
-    <section class="featured-dishes">
-      <div class="container">
-        <div class="section-header">
-          <span class="section-eyebrow">From Our Kitchen</span>
-          <h2 class="section-title">Our Signature Dishes</h2>
-          <p class="section-subtitle">Each dish is a celebration of flavour, crafted with seasonal ingredients and presented with artistry.</p>
-        </div>
-        <div class="dishes-grid">
-
-          <!-- Dish Card 1 -->
-          <article class="dish-card">
-            <div class="dish-image-wrap">
-              <img src="https://images.unsplash.com/photo-1541529086526-db283c563270?w=600&h=400&fit=crop&auto=format" alt="Truffle Arancini" loading="lazy">
-              <span class="dish-category">Starters</span>
-            </div>
-            <div class="dish-body">
-              <h3 class="dish-name">Truffle Arancini</h3>
-              <p class="dish-description">Golden, crispy risotto balls infused with wild black truffle, served with a silky Parmesan cream and a drizzle of truffle oil. A decadent start to any meal.</p>
-              <div class="dish-footer">
-                <span class="dish-price">₹425</span>
-                <a href="menu.html" class="dish-link">View Menu →</a>
-              </div>
-            </div>
-          </article>
-
-          <!-- Dish Card 2 -->
-          <article class="dish-card">
-            <div class="dish-image-wrap">
-              <img src="https://images.unsplash.com/photo-1544025162-d76694265947?w=600&h=400&fit=crop&auto=format" alt="Slow-Braised Lamb Shank" loading="lazy">
-              <span class="dish-category">Mains</span>
-            </div>
-            <div class="dish-body">
-              <h3 class="dish-name">Slow-Braised Lamb Shank</h3>
-              <p class="dish-description">Succulent slow-braised lamb shank infused with rogan josh aromatics, Kashmiri chilies, and whole spices until melt-in-mouth tender. Served with saffron pulao.</p>
-              <div class="dish-footer">
-                <span class="dish-price">₹1,150</span>
-                <a href="menu.html" class="dish-link">View Menu →</a>
-              </div>
-            </div>
-          </article>
-
-          <!-- Dish Card 3 -->
-          <article class="dish-card">
-            <div class="dish-image-wrap">
-              <img src="https://images.unsplash.com/photo-1587314168485-3236d6710814?w=600&h=400&fit=crop&auto=format" alt="Mango & Cardamom Kulfi" loading="lazy">
-              <span class="dish-category">Desserts</span>
-            </div>
-            <div class="dish-body">
-              <h3 class="dish-name">Mango &amp; Cardamom Kulfi</h3>
-              <p class="dish-description">A fragrant and exotic frozen dessert made with Alphonso mango purée, warming cardamom, and pistachios. A refreshing finale that transports you to warmer shores.</p>
-              <div class="dish-footer">
-                <span class="dish-price">₹295</span>
-                <a href="menu.html" class="dish-link">View Menu →</a>
-              </div>
-            </div>
-          </article>
-
-        </div>
-        <div class="section-cta">
-          <a href="menu.html" class="btn-primary">View Full Menu</a>
-        </div>
+    <section class="content">
+      <h2>Popular dishes</h2>
+      <div class="cards">
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1599487488170-d11ec9c172f0?w=600" alt="Chicken tikka">
+          <h3>Chicken Tikka</h3><p>Chicken cooked with yoghurt and spices.</p><p>₹495</p>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1588166524941-3bf61a9c41db?w=600" alt="Butter chicken">
+          <h3>Butter Chicken</h3><p>Chicken in a creamy tomato sauce.</p><p>₹650</p>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1587314168485-3236d6710814?w=600" alt="Mango kulfi">
+          <h3>Mango Kulfi</h3><p>A cold mango and pistachio dessert.</p><p>₹295</p>
+        </article>
       </div>
+      <p><a class="button" href="menu.html">View all dishes</a></p>
     </section>
 
-    <!-- ===== SPECIAL OFFER / HIGHLIGHT BANNER ===== -->
-    <section class="highlight-banner">
-      <div class="container highlight-inner">
-        <div class="highlight-content">
-          <span class="highlight-eyebrow">Chef's Curated Selection</span>
-          <h2 class="highlight-title">Mehak's Royal Dastarkhwan</h2>
-          <p class="highlight-desc">An extraordinary multi-course culinary journey personally curated by founder Mehak, traversing royal Awadhi courts to coastal spice routes. Expertly paired with artisanal Indian mocktails or international wines.</p>
-          <div class="highlight-details">
-            <div class="highlight-detail-item">
-              <span class="highlight-icon">🍽️</span>
-              <div>
-                <strong>5 Courses</strong>
-                <span>₹2,499 per person</span>
-              </div>
-            </div>
-            <div class="highlight-detail-item">
-              <span class="highlight-icon">📅</span>
-              <div>
-                <strong>Available</strong>
-                <span>Tuesday – Thursday evenings</span>
-              </div>
-            </div>
-          </div>
-          <a href="contact.html" class="btn-gold">Reserve Your Experience</a>
-        </div>
-        <div class="highlight-image">
-          <img src="https://images.unsplash.com/photo-1529543544282-ea669407fca3?w=600&h=500&fit=crop&auto=format" alt="Chef's tasting menu elegantly plated" loading="lazy">
-        </div>
-      </div>
+    <section class="content">
+      <h2>Visit us</h2>
+      <p>Near India Gate, Rajpath, New Delhi 110001</p>
+      <p>Monday to Friday: 12 pm–10 pm<br>Saturday: 11 am–11 pm<br>Sunday: 12 pm–9 pm</p>
+      <a href="contact.html">Contact and reservations</a>
     </section>
-
-    <!-- ===== WHY CHOOSE US ===== -->
-    <section class="why-us">
-      <div class="container">
-        <div class="section-header">
-          <span class="section-eyebrow">Why Dine With Us</span>
-          <h2 class="section-title">The Urban Plate Difference</h2>
-          <p class="section-subtitle">We go beyond the plate — every visit is crafted to be extraordinary from the moment you arrive.</p>
-        </div>
-        <div class="features-grid">
-
-          <div class="feature-tile">
-            <div class="feature-icon" aria-hidden="true">🌿</div>
-            <h3 class="feature-title">Locally Sourced</h3>
-            <p class="feature-desc">We partner with trusted local farmers and artisan producers to bring the freshest, most sustainable ingredients to your plate every single day.</p>
-          </div>
-
-          <div class="feature-tile">
-            <div class="feature-icon" aria-hidden="true">👨‍🍳</div>
-            <h3 class="feature-title">Master Indian Chefs</h3>
-            <p class="feature-desc">Guided by founder Mehak's culinary ethos, our master chefs weave generational Indian culinary secrets with refined contemporary plating.</p>
-          </div>
-
-          <div class="feature-tile">
-            <div class="feature-icon" aria-hidden="true">🍷</div>
-            <h3 class="feature-title">Artisanal Pairings</h3>
-            <p class="feature-desc">From handcrafted botanical coolers and saffron elixirs to an exquisite sommelier selection of over 200 cellar labels.</p>
-          </div>
-
-          <div class="feature-tile">
-            <div class="feature-icon" aria-hidden="true">⭐</div>
-            <h3 class="feature-title">Atithi Devo Bhava</h3>
-            <p class="feature-desc">Celebrated with top national culinary accolades, our guest philosophy honours every visitor with warmth, reverence, and unconditional care.</p>
-          </div>
-
-        </div>
-      </div>
-    </section>
-
-    <!-- ===== OPENING HOURS TEASER ===== -->
-    <section class="hours-teaser">
-      <div class="container hours-inner">
-        <div class="hours-content">
-          <span class="section-eyebrow">We're Open</span>
-          <h2 class="section-title">Come Visit Us</h2>
-          <p class="hours-address">📍 Near India Gate, Rajpath, New Delhi 110001</p>
-          <ul class="hours-list" aria-label="Opening hours">
-            <li>
-              <span class="hours-day">Monday – Friday</span>
-              <span class="hours-time">12pm – 10pm</span>
-            </li>
-            <li>
-              <span class="hours-day">Saturday</span>
-              <span class="hours-time">11am – 11pm</span>
-            </li>
-            <li>
-              <span class="hours-day">Sunday</span>
-              <span class="hours-time">12pm – 9pm</span>
-            </li>
-          </ul>
-          <div class="hours-actions">
-            <a href="contact.html" class="btn-primary">Get Directions</a>
-            <a href="contact.html" class="btn-outline">Make a Reservation</a>
-          </div>
-        </div>
-        <div class="hours-map-placeholder" aria-label="Interactive map showing location near India Gate, New Delhi">
-          <iframe
-            src="https://maps.google.com/maps?q=India+Gate,+Rajpath,+New+Delhi,+Delhi+110001&t=&z=15&ie=UTF8&iwloc=&output=embed"
-            width="100%"
-            height="100%"
-            style="border:0; width:100%; min-height:380px; border-radius:12px; display:block;"
-            allowfullscreen=""
-            loading="lazy"
-            referrerpolicy="no-referrer-when-downgrade"
-            title="Google Map location near India Gate, New Delhi">
-          </iframe>
-        </div>
-      </div>
-    </section>
-
   </main>
 
-  <!-- ===== FOOTER ===== -->
-  <footer class="site-footer">
-    <div class="container footer-inner">
-      <div class="footer-brand">
-        <span class="logo-name">The Urban Plate</span>
-        <p>A culinary creation by Mehak — where authentic Indian soul meets modern elegance in New Delhi.</p>
-        <div class="social-links">
-          <a href="#" aria-label="Facebook">📘</a>
-          <a href="#" aria-label="Instagram">📸</a>
-          <a href="#" aria-label="Twitter">🐦</a>
-        </div>
-      </div>
-      <div class="footer-nav">
-        <h4>Quick Links</h4>
-        <ul>
-          <li><a href="index.html">Home</a></li>
-          <li><a href="menu.html">Menu</a></li>
-          <li><a href="about.html">About Us</a></li>
-          <li><a href="gallery.html">Gallery</a></li>
-          <li><a href="contact.html">Contact</a></li>
-        </ul>
-      </div>
-      <div class="footer-contact">
-        <h4>Contact Us</h4>
-        <p>Near India Gate, Rajpath<br>New Delhi, Delhi 110001</p>
-        <p>📞 +91 11 2338 0958</p>
-        <p>✉️ hello@theurbanplate.in</p>
-      </div>
-    </div>
-    <div class="footer-bar">
-      <div class="container">
-        <p>&copy; <span id="current-year"></span> Made with ❤️ by Mehak</p>
-      </div>
-    </div>
-  </footer>
-
-  <script src="js/main.js" defer></script>
+  <footer><p>The Urban Plate · New Delhi · +91 11 2338 0958</p></footer>
 </body>
 </html>
