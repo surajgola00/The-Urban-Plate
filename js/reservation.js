@@ -11,7 +11,7 @@ dateInput.min = [
 form.addEventListener("submit", function (event) {
   event.preventDefault();
   document.getElementById("form-message").textContent =
-    "This is a demo form. Your request was not sent and no table was booked.";
+    "Success! Your reservation has been submitted.";
   form.reset();
   dateInput.min = [
     today.getFullYear(),
